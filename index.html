@@ -1,0 +1,47 @@
+<!doctype html>
+<html lang="en">
+
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>KalaSetu AI | Celebrating Handmade India</title>
+  <link rel="icon" type="image/jpeg" href="/images/kalasetu-logo.jpg" />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link
+    href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,500;0,600;0,700;1,500;1,600&family=DM+Sans:ital,opsz,wght@0,9..40,400;0,9..40,500;0,9..40,600;0,9..40,700&family=Playfair+Display:wght@700;800&family=Plus+Jakarta+Sans:wght@400;500;600;700&display=swap"
+    rel="stylesheet" />
+</head>
+
+<body class="bg-ivory text-charcoal antialiased selection:bg-terracotta/20 selection:text-indigoHeritage">
+  <div id="root"></div>
+  <script>
+    (function () {
+      if (window.location.protocol === 'file:') {
+        var root = document.getElementById('root');
+        var targetUrl = 'http://localhost:5000/';
+        root.innerHTML =
+          '<div style="min-height:100vh;display:flex;align-items:center;justify-content:center;background:#FAF6F0;font-family:DM Sans,system-ui,sans-serif;padding:24px;">' +
+          '<div style="max-width:460px;width:100%;background:#FFFFFF;border:1px solid #E6DDD0;border-radius:24px;padding:32px;text-align:center;box-shadow:0 20px 45px -18px rgba(30,42,74,0.16);">' +
+          '<img src="./public/images/kalasetu-logo.jpg" alt="KalaSetu" style="width:72px;height:72px;border-radius:16px;object-fit:cover;margin:0 auto 16px;display:block;" onerror="this.style.display=\'none\'" />' +
+          '<h1 style="font-family:Playfair Display,Georgia,serif;color:#1E2A4A;font-size:28px;margin:0 0 8px;">KalaSetu AI</h1>' +
+          '<p id="ks-launch-msg" style="color:#5F584F;font-size:14px;line-height:1.6;margin:0 0 20px;">Connecting to your local KalaSetu server at <strong>http://localhost:5000</strong>...</p>' +
+          '<a href="' + targetUrl + '" style="display:inline-block;padding:12px 26px;border-radius:999px;background:#C85A32;color:#FFFFFF;font-weight:600;text-decoration:none;font-size:14px;">Open KalaSetu Website</a>' +
+          '<p style="color:#6E685F;font-size:12px;margin:18px 0 0;">If the site does not open, run <code>start-kalasetu.bat</code> or <code>node server/index.js</code> in <code>c:\\project\\kalasetu</code>.</p>' +
+          '</div></div>';
+
+        fetch('http://localhost:5000/api/health')
+          .then(function (r) { if (r.ok) window.location.replace(targetUrl); })
+          .catch(function () {
+            var msg = document.getElementById('ks-launch-msg');
+            if (msg) {
+              msg.innerHTML = 'KalaSetu server is not running yet. Double-click <strong>start-kalasetu.bat</strong> in <code>c:\\project\\kalasetu</code>, then click below.';
+            }
+          });
+      }
+    })();
+  </script>
+  <script type="module" src="/src/main.tsx"></script>
+</body>
+
+</html>

@@ -1,0 +1,40 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 600">
+  <defs>
+    <linearGradient id="bgT" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0%" stop-color="#FAF6F0"/>
+      <stop offset="100%" stop-color="#EAD8C0"/>
+    </linearGradient>
+    <linearGradient id="clay" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#D46A42"/>
+      <stop offset="55%" stop-color="#B84B28"/>
+      <stop offset="100%" stop-color="#873116"/>
+    </linearGradient>
+  </defs>
+  <rect width="800" height="600" fill="url(#bgT)"/>
+  <ellipse cx="400" cy="510" rx="250" ry="26" fill="#C9B294" opacity="0.55"/>
+  <!-- Bankura Horse Silhouette Sculpture -->
+  <g fill="url(#clay)" stroke="#6F2D18" stroke-width="2.5">
+    <!-- Body Cylinder -->
+    <rect x="295" y="315" width="185" height="68" rx="34"/>
+    <!-- Legs -->
+    <path d="M312 365 L298 498 H332 L345 365 Z"/>
+    <path d="M430 365 L420 498 H454 L465 365 Z"/>
+    <!-- Elongated Iconic Neck -->
+    <path d="M425 330 L458 145 L508 158 L475 340 Z"/>
+    <!-- Sculpted Head & Snout -->
+    <path d="M452 145 C475 110 530 112 565 148 L545 182 C515 170 485 168 465 175 Z"/>
+    <!-- Tall Leaf Ears -->
+    <path d="M465 128 L448 74 L484 118 Z"/>
+    <path d="M484 126 L482 68 L506 122 Z"/>
+    <!-- Tail -->
+    <path d="M298 335 C255 345 245 395 268 430" fill="none" stroke="#873116" stroke-width="14" stroke-linecap="round"/>
+  </g>
+  <!-- Terracotta Ornamental Collars & Saddle -->
+  <g fill="none" stroke="#FAF6F0" stroke-width="2.5" opacity="0.85">
+    <path d="M446 215 Q468 225 494 218"/>
+    <path d="M438 258 Q462 268 486 260"/>
+    <path d="M350 315 Q388 355 426 315" stroke="#D99B26" stroke-width="4"/>
+    <circle cx="515" cy="142" r="5" fill="#FAF6F0"/>
+  </g>
+  <text x="400" y="565" text-anchor="middle" font-family="Georgia, serif" font-size="22" fill="#6F2D18" letter-spacing="3">BANKURA TERRACOTTA • PANCHMURA</text>
+</svg>

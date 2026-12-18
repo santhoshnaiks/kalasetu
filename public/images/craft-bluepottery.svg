@@ -1,0 +1,48 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 600">
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#FAF6F0"/>
+      <stop offset="100%" stop-color="#EFE4D2"/>
+    </linearGradient>
+    <linearGradient id="cobalt" x1="0" y1="0" x2="0.8" y2="1">
+      <stop offset="0%" stop-color="#22458B"/>
+      <stop offset="50%" stop-color="#1E2A4A"/>
+      <stop offset="100%" stop-color="#122140"/>
+    </linearGradient>
+    <radialGradient id="glaze" cx="35%" cy="30%" r="65%">
+      <stop offset="0%" stop-color="#FFFFFF" stop-opacity="0.45"/>
+      <stop offset="40%" stop-color="#3FB0C4" stop-opacity="0.22"/>
+      <stop offset="100%" stop-color="#1E2A4A" stop-opacity="0"/>
+    </radialGradient>
+  </defs>
+  <rect width="800" height="600" fill="url(#bg)"/>
+  <ellipse cx="400" cy="515" rx="220" ry="28" fill="#D3BFA4" opacity="0.5"/>
+  <!-- Arch Niche -->
+  <path d="M180 510 V220 C180 110 300 70 400 70 C500 70 620 110 620 220 V510 Z" fill="#F4EAD9" stroke="#D99B26" stroke-width="2" opacity="0.7"/>
+  <!-- Amphora Vase -->
+  <path d="M350 135 H450 L435 170 C515 215 545 310 510 405 C485 468 450 495 445 505 H355 C350 495 315 468 290 405 C255 310 285 215 365 170 Z" fill="url(#cobalt)" stroke="#122140" stroke-width="3"/>
+  <!-- Neck Band -->
+  <rect x="355" y="142" width="90" height="22" rx="4" fill="#3FB0C4" opacity="0.9"/>
+  <path d="M365 153 L380 145 L395 153 L410 145 L425 153 L440 145" fill="none" stroke="#FAF6F0" stroke-width="2.5"/>
+  <!-- Turquoise Floral Medallions -->
+  <g stroke="#FAF6F0" stroke-width="2.2" fill="none">
+    <circle cx="400" cy="315" r="78" fill="#2A759E" fill-opacity="0.45" stroke="#5ED2DF" stroke-width="2.5"/>
+    <circle cx="400" cy="315" r="56" stroke="#FAF6F0" stroke-dasharray="6 5"/>
+    <!-- Central Lotus -->
+    <path d="M400 265 C418 288 418 312 400 335 C382 312 382 288 400 265 Z" fill="#5ED2DF" fill-opacity="0.85"/>
+    <path d="M400 335 C425 312 442 308 446 325 C430 338 414 342 400 335 Z" fill="#FAF6F0" fill-opacity="0.85"/>
+    <path d="M400 335 C375 312 358 308 354 325 C370 338 386 342 400 335 Z" fill="#FAF6F0" fill-opacity="0.85"/>
+    <path d="M400 335 C422 342 435 358 424 370 C412 365 404 352 400 335 Z" fill="#D99B26" fill-opacity="0.9"/>
+    <path d="M400 335 C378 342 365 358 376 370 C388 365 396 352 400 335 Z" fill="#D99B26" fill-opacity="0.9"/>
+    <!-- Arabesque Side Vines -->
+    <path d="M312 290 C295 315 298 350 322 372" stroke="#5ED2DF" stroke-width="3"/>
+    <path d="M488 290 C505 315 502 350 478 372" stroke="#5ED2DF" stroke-width="3"/>
+    <circle cx="305" cy="330" r="8" fill="#FAF6F0"/>
+    <circle cx="495" cy="330" r="8" fill="#FAF6F0"/>
+  </g>
+  <!-- Glaze Highlight -->
+  <path d="M350 135 H450 L435 170 C515 215 545 310 510 405 C485 468 450 495 445 505 H355 C350 495 315 468 290 405 C255 310 285 215 365 170 Z" fill="url(#glaze)"/>
+  <!-- Rim -->
+  <ellipse cx="400" cy="135" rx="53" ry="11" fill="#2A759E" stroke="#FAF6F0" stroke-width="2"/>
+  <text x="400" y="565" text-anchor="middle" font-family="Georgia, serif" font-size="22" fill="#1E2A4A" letter-spacing="3">JAIPUR BLUE POTTERY • SANGANER</text>
+</svg>

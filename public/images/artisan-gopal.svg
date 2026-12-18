@@ -1,0 +1,12 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 400">
+  <rect width="400" height="400" fill="#FDF8EB"/>
+  <circle cx="200" cy="200" r="175" fill="#FAF6F0" stroke="#D99B26" stroke-width="4"/>
+  <path d="M85 380 C95 288 135 260 200 260 C265 260 305 288 315 380 Z" fill="#FAF6F0" stroke="#1E2A4A" stroke-width="3"/>
+  <circle cx="200" cy="182" r="54" fill="#B0734D"/>
+  <!-- Rajasthani Turban -->
+  <path d="M136 165 C132 110 175 88 205 90 C248 92 270 120 262 165 C235 148 165 148 136 165 Z" fill="#C85A32"/>
+  <path d="M148 145 Q200 115 255 145" fill="none" stroke="#D99B26" stroke-width="8"/>
+  <path d="M178 206 Q200 218 222 206" fill="none" stroke="#222" stroke-width="4" stroke-linecap="round"/>
+  <circle cx="182" cy="178" r="4" fill="#222"/>
+  <circle cx="218" cy="178" r="4" fill="#222"/>
+</svg>

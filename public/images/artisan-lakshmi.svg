@@ -1,0 +1,14 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 400">
+  <rect width="400" height="400" fill="#F2EAE0"/>
+  <circle cx="200" cy="200" r="175" fill="#FAF6F0" stroke="#D99B26" stroke-width="4"/>
+  <!-- Saree Pallu & Blouse -->
+  <path d="M80 380 C90 285 135 255 200 255 C265 255 310 285 320 380 Z" fill="#C85A32"/>
+  <path d="M115 380 L235 258 L275 268 L175 380 Z" fill="#1E2A4A"/>
+  <!-- Face & Hair -->
+  <circle cx="200" cy="172" r="58" fill="#B57B56"/>
+  <path d="M142 168 C142 115 170 98 200 98 C230 98 258 115 258 168 C242 135 158 135 142 168 Z" fill="#1E2028"/>
+  <circle cx="200" cy="150" r="6" fill="#C85A32"/>
+  <path d="M180 198 Q200 212 220 198" fill="none" stroke="#532314" stroke-width="3" stroke-linecap="round"/>
+  <circle cx="180" cy="168" r="4" fill="#222"/>
+  <circle cx="220" cy="168" r="4" fill="#222"/>
+</svg>

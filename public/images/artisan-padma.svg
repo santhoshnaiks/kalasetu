@@ -1,0 +1,12 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 400">
+  <rect width="400" height="400" fill="#EEF1F7"/>
+  <circle cx="200" cy="200" r="175" fill="#FAF6F0" stroke="#1E2A4A" stroke-width="4"/>
+  <!-- Two Weavers Silhouette Portrait -->
+  <path d="M60 380 C70 300 105 275 155 275 C195 275 215 300 225 380 Z" fill="#1E2A4A"/>
+  <path d="M175 380 C185 295 225 270 270 270 C315 270 345 295 355 380 Z" fill="#D99B26"/>
+  <circle cx="150" cy="192" r="46" fill="#A66B46"/>
+  <path d="M104 185 C104 142 126 128 150 128 C174 128 196 142 196 185 C180 160 120 160 104 185 Z" fill="#222"/>
+  <circle cx="265" cy="200" r="44" fill="#B57B56"/>
+  <path d="M221 195 C221 154 242 140 265 140 C288 140 309 154 309 195 C295 170 235 170 221 195 Z" fill="#1E2028"/>
+  <circle cx="265" cy="180" r="5" fill="#C85A32"/>
+</svg>
